@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "id": "@test/mock-plugin",
+  "name": "Mock Plugin",
+  "version": "1.0.0",
+  "runtime": { "main": "index.ts" },
+  "contributes": {
+    "widget": {
+      "id": "mock-widget",
+      "executable": true,
+      "displayName": "Mock Widget",
+      "defaultOptions": { "color": "blue" }
+    },
+    "service": {
+      "id": "mock-service",
+      "executable": true,
+      "displayName": "Mock Service"
+    }
+  }
+}

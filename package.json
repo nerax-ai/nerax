@@ -1,0 +1,23 @@
+{
+  "license": "MIT",
+  "name": "nerax-ai",
+  "version": "0.2.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "monoup clean && monoup build",
+    "test": "bun run build && bun test",
+    "lint": "bunx tsc -p packages/storage/tsconfig.json --noEmit --pretty false && bunx tsc -p packages/logger/tsconfig.json --noEmit --pretty false && bunx tsc -p packages/plugin/tsconfig.json --noEmit --pretty false && bun scripts/check-maintainability.ts",
+    "clean": "monoup clean",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\""
+  },
+  "devDependencies": {
+    "@types/semver": "7.8.0",
+    "bun-types": "^1.3.9",
+    "monoup": "^0.4.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.7.3"
+  }
+}

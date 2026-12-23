@@ -1,0 +1,8 @@
+{
+  "manifestVersion": 1,
+  "id": "packed-author",
+  "name": "Packed author",
+  "version": "1.0.0",
+  "runtime": { "main": "index.ts" },
+  "contributes": { "command": [{ "id": "hello", "executable": true }] }
+}
