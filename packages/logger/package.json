@@ -1,5 +1,11 @@
 {
   "name": "@nerax-ai/logger",
+  "description": "Structured logging and scoped logger runtimes for JavaScript applications.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nerax-ai/nerax.git",
+    "directory": "packages/logger"
+  },
   "version": "0.2.0",
   "license": "MIT",
   "main": "./dist/index.js",

@@ -1,5 +1,11 @@
 {
   "name": "@nerax-ai/storage",
+  "description": "File-backed configuration and storage utilities for JavaScript applications.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nerax-ai/nerax.git",
+    "directory": "packages/storage"
+  },
   "version": "0.2.0",
   "license": "MIT",
   "main": "./dist/index.js",

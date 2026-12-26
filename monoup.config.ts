@@ -2,7 +2,7 @@ import { defineConfig } from 'monoup';
 
 export default defineConfig({
   monorepo: true,
-  sourcemap: true,
+  sourcemap: false,
   build: {
     main: false,
     typescript: {

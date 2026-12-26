@@ -1,5 +1,11 @@
 {
   "name": "@nerax-ai/plugin",
+  "description": "Plugin contracts, registry and lifecycle management for extensible hosts.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nerax-ai/nerax.git",
+    "directory": "packages/plugin"
+  },
   "version": "0.2.0",
   "license": "MIT",
   "engines": {
